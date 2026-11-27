@@ -56,6 +56,7 @@ The workbook was cleaned before modelling. The final file passes these checks:
 - Derived fields added: **Age Group** (18-35, 36-50, 51-65, 65+) and **Length of Stay** (Discharge Date − Date of Admission, 1–30 days)
 
 ## Dashboard Features
+![Healthcare Dashboard](images/dashboard.png)
 | Visual | Purpose |
 |---|---|
 | KPI cards | Total Patients, Total Billing, Avg Billing per Patient, Avg Length of Stay |
