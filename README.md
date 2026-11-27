@@ -28,6 +28,8 @@ An end-to-end analysis of **49,903 hospital admissions** (May 2019 – May 2024)
 ## Project Overview
 Hospital administrators need a quick, reliable view of who is being admitted, why, how long they stay and what it costs. This project turns a raw patient-admissions file into a single-page dashboard that answers those questions and lets users slice the data by **admission date, admission type, gender and insurance provider**.
 
+##![Healthcare Dashboard](images/dashboard.png)
+
 ## Business Questions
 - How many patients are admitted, and how has volume changed over time?
 - What is the total and average billing, and which insurers account for the most revenue?
@@ -56,7 +58,6 @@ The workbook was cleaned before modelling. The final file passes these checks:
 - Derived fields added: **Age Group** (18-35, 36-50, 51-65, 65+) and **Length of Stay** (Discharge Date − Date of Admission, 1–30 days)
 
 ## Dashboard Features
-![Healthcare Dashboard](images/dashboard.png)
 | Visual | Purpose |
 |---|---|
 | KPI cards | Total Patients, Total Billing, Avg Billing per Patient, Avg Length of Stay |
