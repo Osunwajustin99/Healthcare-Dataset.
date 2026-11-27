@@ -29,7 +29,7 @@ An end-to-end analysis of **49,903 hospital admissions** (May 2019 – May 2024)
 Hospital administrators need a quick, reliable view of who is being admitted, why, how long they stay and what it costs. This project turns a raw patient-admissions file into a single-page dashboard that answers those questions and lets users slice the data by **admission date, admission type, gender and insurance provider**.
 
 ##![Healthcare Dashboard](images/dashboard.png)
-
+<img src="./overview.png" alt="Healthcare-Dataset" width="100%">
 ## Business Questions
 - How many patients are admitted, and how has volume changed over time?
 - What is the total and average billing, and which insurers account for the most revenue?
